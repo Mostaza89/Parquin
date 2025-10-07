@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Parqueadero de Autos Inteligente", "miniproyectos\Parqueadero de Autos Inteligente.csproj", "{41F91AF3-FA58-4901-B849-B7C6884930E6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41F91AF3-FA58-4901-B849-B7C6884930E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41F91AF3-FA58-4901-B849-B7C6884930E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41F91AF3-FA58-4901-B849-B7C6884930E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41F91AF3-FA58-4901-B849-B7C6884930E6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9258A5E-88DD-4B14-B3A5-23DD2DEEEE1A}
+	EndGlobalSection
+EndGlobal
